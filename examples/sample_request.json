@@ -1,0 +1,14 @@
+{
+  "model": "Gemini 3.8 Flash",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a concise assistant."
+    },
+    {
+      "role": "user",
+      "content": "Say hello in exactly three words."
+    }
+  ],
+  "stream": false
+}

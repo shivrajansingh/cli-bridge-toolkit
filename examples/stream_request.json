@@ -1,0 +1,11 @@
+{
+  "model": "Claude Sonnet 4.6",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Why is the sky blue? Answer briefly."
+    }
+  ],
+  "stream": true,
+  "session_id": "sample-session"
+}

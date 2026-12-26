@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cli-bridge-toolkit": {
+      "command": "cli-bridge-mcp",
+      "env": {
+        "CLI_BRIDGE_AGY_BIN": "agy"
+      }
+    }
+  }
+}
